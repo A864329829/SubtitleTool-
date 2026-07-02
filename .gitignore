@@ -1,0 +1,10 @@
+*.exe
+*.zip
+*.pyz
+*.pkg
+*.toc
+*.html
+build/
+dist/
+__pycache__/
+*.pyc
